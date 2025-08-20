@@ -79,14 +79,14 @@ body {
 
 .subMenu ul li {
     list-style: none;
-    margin: 26px;
+    margin: 100px;
     margin-top: 10px;
     cursor: pointer;
 }
 
 .subMenu ul li:hover {
     border-bottom: 2px solid white;
-    color: black;
+    color: rgb(186, 20, 20);
 }
 
 .subMenu {
@@ -98,27 +98,42 @@ body {
 .subMenu ul {
     display: inline-flex;
 }
-
 .pageSection {
     display: grid;
-    grid-template-columns: repeat(4, 300px);
-    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
 }
 
 .pageImg {
-    width: 250px;
+    width: 100%;
     height: 250px;
-    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
 }
 
 .pageImg img {
-    width: 80%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease-in-out;
 }
 
 .pageImg img:hover {
-    transform: scale(1.2);
-    transition: transform 0.3s ease-in-out;
+    transform: scale(1.1);
 }
+
+.proModel {
+    text-align: center;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
 
 .ind-image {
     width: 500px;
@@ -155,38 +170,6 @@ body {
     cursor: pointer;
 }
 
-.fullpage {
-    display: flex;
-}
-
-.pro-selected {
-    width: 30%;
-    border: 1px solid black;
-    margin-right: 20px;
-}
-
-.pro-selected {
-    position: fixed;
-    width: 200px;
-    top: 100;
-    left: 0;
-    height: 100vh;
-    background-color: aliceblue;
-    overflow-y: auto;
-    padding: 20px;
-}
-
-.pageSection {
-    margin-left: 220px;
-}
-
-.pro-input input {
-    margin: 5px;
-}
-
-ul li {
-    color: white;
-}
 
 .cart-section {
     display: flex;
