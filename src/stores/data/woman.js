@@ -92,7 +92,7 @@ export const womanData = [{
         "image": "/assets/Woman/8.jpg",
         "type": "Swimwear",
         "brand": "Secret",
-        "model": "Bikini Set",
+        "model": "sample Set",
         "price": "59.50",
         "category": "Clothing",
         "description": "A stylish bikini set with vibrant patterns, perfect for beach days."
